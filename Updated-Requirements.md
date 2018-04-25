@@ -15,6 +15,6 @@ _**Admin Users**_
 
 * **Raise User Privileges** ----> An _admin user_ can raise a user to administrator status
 * **Edit Virus List** ----> An _admin user_ can choose to add a virus ID to the current list of virus IDs, remove a virus ID that is currently on the list of virus IDs, or simply view the entire virus ID list
-* **Add Virus ID **----> An _admin user_ can add a virus ID to the virus list _(Subcase of Edit Virus List)_
+* **Add Virus ID**----> An _admin user_ can add a virus ID to the virus list _(Subcase of Edit Virus List)_
 * **Remove Virus ID** ----> An _admin user_ can remove a virus ID from the virus list _(Subcase of Edit Virus List)_
-* **View Virus List **----> An _admin user_ can view the list of MD5 hashes and their associated virus _(Subcase of Edit Virus List)_
+* **View Virus List**----> An _admin user_ can view the list of MD5 hashes and their associated virus _(Subcase of Edit Virus List)_
