@@ -1,7 +1,7 @@
-# USE CASE DIAGRAM
+### Use Case Diagram
 ![](https://i.imgur.com/IwJrEYv.png)
 
-## USE CASE DESCRIPTIONS
+### Use Case Descriptions
 **_Users_**
 * **Scan** ----> A _user_ can select a specific file to scan, select a directory to scan, or press a button to automatically scan the entire host machine
 * **Single Scan** ----> A _user_ can select a file or directory from windows file explorer to scan for viruses _(Subcase of Scan)_
