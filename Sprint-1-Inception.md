@@ -41,6 +41,8 @@ Udemy Course: Build an Advanced Keylogger using C++ for Ethical Hacking​
 ### Architectural Design
 ![](https://i.imgur.com/FOJJvxD.png)
 
+***
+
 **Determining NOP:**
 
 **Screens**
