@@ -14,3 +14,16 @@
 
 **Communication/Use-Case Story Diagram**
 ![](https://i.imgur.com/VvDFf64.png)
+
+### Abuse Cases
+### **Scan**
+* **Name**: Hijack Scanner
+* **Description**: Attacker takes control of the scanner to use on the persons computer
+* **Author/Date**: Ian Russo || May 2018
+* **Actor**: Outside Attacker
+* **Actor Action**: Uses vulnerability to enter system and scans for personal data
+* **Story**:  
+1. Attacker exploits a vulnerability and gets into the system
+2. Attacker elevates privileges
+3. Attacker changes Virus ID List to include signs of personal data
+4. Attacker scans computer for personal data, and exploits what is found
