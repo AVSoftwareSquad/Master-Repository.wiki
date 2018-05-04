@@ -56,7 +56,7 @@ Notify Users ---> Simple(1)
 **Reports**
 
 None
-
+***
 3GL Components
 
 Server Side (md5 Comparisons) – 2 Components --- > Difficult(10) * 2 = 20
@@ -74,5 +74,5 @@ Assume we can each work 12hr/week.
 There are 140 hours in a standard person month.
 
 192/140 = 0.57
-
+***
 Months = 2.15 x 1/1.37 = 1.57 Months
