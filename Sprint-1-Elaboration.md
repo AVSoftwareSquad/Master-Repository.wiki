@@ -1,7 +1,7 @@
 ### Refined Use-Case Narratives
 ### **Scan**
 **Story Narrative**
-* **Name: **Scan Use-Case
+* **Name: ** Scan Use-Case
 * **Description: ** Use can select a file and scan it for a virus infection.
 * **Author/Date: ** Ian Russo || May 2018
 * **Actor: ** Product User
