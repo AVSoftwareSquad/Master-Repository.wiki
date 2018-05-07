@@ -1,3 +1,5 @@
+### Elaboration Use-Case Diagram
+![](https://i.imgur.com/HzG7XVA.png)
 ### Refined Use-Case Narratives
 ### **Scan**
 **Story Narrative**
