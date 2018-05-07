@@ -15,7 +15,7 @@
 4. Scan Controller searches Virus ID List for File ID and delivers results to results UI
 
 **Communication/Use-Case Story Diagram**
-![](https://i.imgur.com/VvDFf64.png)
+![](https://i.imgur.com/BibhcW7.png)
 
 **Elaboration Deployment Diagram**
 ![](https://i.imgur.com/qdTykv5.png)
