@@ -2,7 +2,7 @@
 ### **Scan**
 **Story Narrative**
 * **Name**: Scan Use-Case
-* **Description**: Use can select a file and scan it for a virus infection.
+* **Description**: User can select a file and scan it for a virus infection.
 * **Author/Date**: Ian Russo || May 2018
 * **Actor**: Product User
 * **Actor Action**: Click scan button and pick a file to scan
