@@ -17,6 +17,9 @@
 **Communication/Use-Case Story Diagram**
 ![](https://i.imgur.com/VvDFf64.png)
 
+**Elaboration Deployment Diagram**
+![](https://imgur.com/a/cKz467p)
+
 ### Abuse Cases
 ### **Scan**
 * **Name**: Hijack Scanner
