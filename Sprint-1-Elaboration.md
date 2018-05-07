@@ -18,7 +18,7 @@
 ![](https://i.imgur.com/VvDFf64.png)
 
 **Elaboration Deployment Diagram**
-![](https://imgur.com/a/cKz467p)
+![](https://imgur.com/qdTykv5)
 
 ### Abuse Cases
 ### **Scan**
